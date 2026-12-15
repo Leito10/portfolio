@@ -1,0 +1,22 @@
+# macOS y temporales
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Entornos y credenciales
+.env
+.env.*
+*.pem
+
+# Documentos internos y versiones de trabajo (no se publican)
+NOTAS_INTERNAS.txt
+CV*.pdf
+Portfolio_Integral_v2.*
+Portfolio_Integral_v3.pdf
